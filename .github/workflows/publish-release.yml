@@ -22,6 +22,8 @@ jobs:
     name: Create or Update GitHub Release
     needs: build-multiarch
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
